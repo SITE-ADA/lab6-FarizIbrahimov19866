@@ -57,7 +57,6 @@ public class CategoryServiceImpl implements CategoryService {
         product.getCategories().add(category);
         productRepository.save(product);
 
-        // Owner of the relationship is Product, but response is for Category.
         return CategoryMapper.toResponseDto(category);
     }
 
